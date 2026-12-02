@@ -1,0 +1,1094 @@
+{
+  "summary": {
+    "all": {
+      "count": 12,
+      "edits": 22,
+      "referenceCharacters": 2005,
+      "fieldMatches": 103,
+      "fields": 108,
+      "exactItemTables": 11,
+      "exactDocuments": 8
+    },
+    "ocr": {
+      "count": 7,
+      "edits": 22,
+      "referenceCharacters": 1085,
+      "fieldMatches": 58,
+      "fields": 63,
+      "exactItemTables": 6,
+      "exactDocuments": 3
+    },
+    "textPdf": {
+      "count": 5,
+      "edits": 0,
+      "referenceCharacters": 920,
+      "fieldMatches": 45,
+      "fields": 45,
+      "exactItemTables": 5,
+      "exactDocuments": 5
+    }
+  },
+  "documents": [
+    {
+      "id": "01-us-invoice",
+      "file": "docs/samples/audit/01-us-invoice.pdf",
+      "medium": "text PDF",
+      "language": "eng",
+      "method": "PDF text",
+      "confidence": [
+        null
+      ],
+      "referenceCharacters": 189,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Invoice",
+          "actual": "Invoice",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "EN-1042",
+          "actual": "EN-1042",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-06-18",
+          "actual": "2026-06-18",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Northline Studio",
+          "actual": "Northline Studio",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Sample Workshop",
+          "actual": "Sample Workshop",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "actual": "USD",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": 240,
+          "actual": 240,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": 48,
+          "actual": 48,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 288,
+          "actual": 288,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Design services",
+          "quantity": 2,
+          "unitPrice": 120,
+          "lineTotal": 240
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Design services",
+          "quantity": 2,
+          "unitPrice": 120,
+          "lineTotal": 240
+        }
+      ],
+      "referenceText": "INVOICE #EN-1042\nDate: June 18, 2026\nVendor: Northline Studio\nBill to: Sample Workshop\nCurrency: USD\nDesign services | 2 | 120.00 | 240.00\nSubtotal: 240.00\nTax: 48.00\nAmount due: US$ 288.00",
+      "transcript": "INVOICE #EN-1042\n\nDate: June 18, 2026\n\nVendor: Northline Studio\n\nBill to: Sample Workshop\n\nCurrency: USD\n\nDesign services | 2 | 120.00 | 240.00\n\nSubtotal: 240.00\n\nTax: 48.00\n\nAmount due: US$ 288.00"
+    },
+    {
+      "id": "02-euro-invoice",
+      "file": "docs/samples/audit/02-euro-invoice.pdf",
+      "medium": "text PDF",
+      "language": "eng",
+      "method": "PDF text",
+      "confidence": [
+        null
+      ],
+      "referenceCharacters": 225,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Invoice",
+          "actual": "Invoice",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "EU-204",
+          "actual": "EU-204",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-06-27",
+          "actual": "2026-06-27",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Paper Sample Lab",
+          "actual": "Paper Sample Lab",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Demo Makers",
+          "actual": "Demo Makers",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": 1234.5,
+          "actual": 1234.5,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": 246.9,
+          "actual": 246.9,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 1481.4,
+          "actual": 1481.4,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Paper rolls",
+          "quantity": 2.5,
+          "unitPrice": 400,
+          "lineTotal": 1000
+        },
+        {
+          "description": "Folding service",
+          "quantity": 1,
+          "unitPrice": 234.5,
+          "lineTotal": 234.5
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Paper rolls",
+          "quantity": 2.5,
+          "unitPrice": 400,
+          "lineTotal": 1000
+        },
+        {
+          "description": "Folding service",
+          "quantity": 1,
+          "unitPrice": 234.5,
+          "lineTotal": 234.5
+        }
+      ],
+      "referenceText": "INVOICE NO. EU-204\nIssued: 27/06/2026\nSupplier: Paper Sample Lab\nCustomer: Demo Makers\nCurrency: EUR\nPaper rolls  2,5  400,00  1.000,00\nFolding service  1  234,50  234,50\nNet amount: 1.234,50\nVAT (20%): 246,90\nGrand total: 1.481,40",
+      "transcript": "INVOICE NO. EU-204\n\nIssued: 27/06/2026\n\nSupplier: Paper Sample Lab\n\nCustomer: Demo Makers\n\nCurrency: EUR\n\nPaper rolls 2,5 400,00 1.000,00\n\nFolding service 1 234,50 234,50\n\nNet amount: 1.234,50\n\nVAT (20%): 246,90\n\nGrand total: 1.481,40"
+    },
+    {
+      "id": "03-uk-invoice",
+      "file": "docs/samples/audit/03-uk-invoice.png",
+      "medium": "PNG scan",
+      "language": "ukr",
+      "method": "Tesseract OCR",
+      "confidence": [
+        91
+      ],
+      "referenceCharacters": 191,
+      "edits": 4,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Invoice",
+          "actual": "Invoice",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "УКР-1042",
+          "actual": "УКР-1042",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-06-18",
+          "actual": "2026-06-18",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Зразок Студія",
+          "actual": "Зразок Студія",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Тест Майстерня",
+          "actual": "Тест Майстерня",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "UAH",
+          "actual": "UAH",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": 240,
+          "actual": 240,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": 48,
+          "actual": 48,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 288,
+          "actual": 288,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Папір",
+          "quantity": 2,
+          "unitPrice": 120,
+          "lineTotal": 240
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Папір",
+          "quantity": 2,
+          "unitPrice": 120,
+          "lineTotal": 240
+        }
+      ],
+      "referenceText": "РАХУНОК\nНомер: УКР-1042\nДата: 18 червня 2026\nПостачальник: Зразок Студія\nПокупець: Тест Майстерня\nВалюта: UAH\nПапір | 2 | 120,00 | 240,00\nСума без ПДВ: 240,00\nПДВ: 48,00\nДо сплати: 288,00 грн",
+      "transcript": "РАХУНОК\n\nНомер: УКР-1042\n\nДата: 18 червня 2026\nПостачальник: Зразок Студія\nПокупець: Тест Майстерня\nВалюта: ЮШАН\n\nПапір | 2 | 120,00 | 240,00\nСума без ПДВ: 240,00\n\nПДВ: 48,00\n\nДо сплати: 288,00 грн\n"
+    },
+    {
+      "id": "04-uk-receipt-scan",
+      "file": "docs/samples/audit/04-uk-receipt-scan.pdf",
+      "medium": "scanned PDF",
+      "language": "ukr",
+      "method": "Tesseract OCR",
+      "confidence": [
+        94
+      ],
+      "referenceCharacters": 168,
+      "edits": 1,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Receipt",
+          "actual": "Receipt",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "K-405",
+          "actual": "К-405",
+          "match": false
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-08",
+          "actual": "2026-07-08",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Демонстраційна Крамниця",
+          "actual": "Демонстраційна Крамниця",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "UAH",
+          "actual": "UAH",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 150,
+          "actual": 150,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Чай",
+          "quantity": 2,
+          "unitPrice": 30.5,
+          "lineTotal": 61
+        },
+        {
+          "description": "Кава",
+          "quantity": 1,
+          "unitPrice": 89,
+          "lineTotal": 89
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Чай",
+          "quantity": 2,
+          "unitPrice": 30.5,
+          "lineTotal": 61
+        },
+        {
+          "description": "Кава",
+          "quantity": 1,
+          "unitPrice": 89,
+          "lineTotal": 89
+        }
+      ],
+      "referenceText": "ФІСКАЛЬНИЙ ЧЕК\nНомер чека: K-405\nДата: 8.7.2026 14:20\nПродавець: Демонстраційна Крамниця\nВалюта: грн\nЧай | 2 | 30,50 | 61,00\nКава | 1 | 89,00 | 89,00\nУсього: 150,00 грн",
+      "transcript": "ФІСКАЛЬНИЙ ЧЕК\n\nНомер чека: К-405\n\nДата: 8.7.2026 14:20\n\nПродавець: Демонстраційна Крамниця\nВалюта: грн\n\nЧай | 2 | 30,50 | 61,00\n\nКава | 1 | 89,00 | 89,00\n\nУсього: 150,00 грн\n"
+    },
+    {
+      "id": "05-us-receipt-photo",
+      "file": "docs/samples/audit/05-us-receipt-photo.jpg",
+      "medium": "simulated photo",
+      "language": "eng",
+      "method": "Tesseract OCR",
+      "confidence": [
+        94
+      ],
+      "referenceCharacters": 154,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Receipt",
+          "actual": "Receipt",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "PX-508",
+          "actual": "PX-508",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-23",
+          "actual": "2026-07-23",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Sample Coffee",
+          "actual": "Sample Coffee",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "actual": "USD",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": 7,
+          "actual": 7,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": 0.56,
+          "actual": 0.56,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 7.56,
+          "actual": 7.56,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Espresso",
+          "quantity": 2,
+          "unitPrice": 3.5,
+          "lineTotal": 7
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Espresso",
+          "quantity": 2,
+          "unitPrice": 3.5,
+          "lineTotal": 7
+        }
+      ],
+      "referenceText": "RECEIPT\nReceipt No: PX-508\nDate: 07/23/2026\nMerchant: Sample Coffee\nCurrency: USD\nEspresso | 2 | 3.50 | 7.00\nSubtotal: 7.00\nSales tax: 0.56\nTOTAL USD 7.56",
+      "transcript": "RECEIPT\nReceipt No: PX-508\nDate: 07/23/2026\nMerchant: Sample Coffee\nCurrency: USD\nEspresso | 2 | 3.50 | 7.00\nSubtotal: 7.00\nSales tax: 0.56\nTOTAL USD 7.56\n"
+    },
+    {
+      "id": "06-uk-delivery",
+      "file": "docs/samples/audit/06-uk-delivery.pdf",
+      "medium": "scanned PDF",
+      "language": "ukr",
+      "method": "Tesseract OCR",
+      "confidence": [
+        90
+      ],
+      "referenceCharacters": 168,
+      "edits": 6,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Delivery Note",
+          "actual": "Delivery Note",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "DN-602",
+          "actual": "0ОМ-602",
+          "match": false
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-24",
+          "actual": "2026-07-24",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Склад Приклад",
+          "actual": "Склад Приклад",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Тест Майстерня",
+          "actual": "Тест Майстерня",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "UAH",
+          "actual": null,
+          "match": false
+        },
+        {
+          "field": "subtotal",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 100,
+          "actual": 100,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Коробка",
+          "quantity": 4,
+          "unitPrice": 25,
+          "lineTotal": 100
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Коробка",
+          "quantity": 4,
+          "unitPrice": 25,
+          "lineTotal": 100
+        }
+      ],
+      "referenceText": "ВИДАТКОВА НАКЛАДНА\nНомер накладної: DN-602\nДата: 2026-07-24\nПостачальник: Склад Приклад\nОдержувач: Тест Майстерня\nВалюта: UAH\nКоробка | 4 | 25,00 | 100,00\nРазом: 100,00",
+      "transcript": "ВИДАТКОВА НАКЛАДНА\nНомер накладної: 0ОМ-602\n\nДата: 2026-07-24\n\nПостачальник: Склад Приклад\nОдержувач: Тест Майстерня\n\nВалюта: ОАН\n\nКоробка | 4 | 25,00 | 100,00\n\nРазом: 100,00\n"
+    },
+    {
+      "id": "07-english-delivery",
+      "file": "docs/samples/audit/07-english-delivery.pdf",
+      "medium": "text PDF",
+      "language": "eng",
+      "method": "PDF text",
+      "confidence": [
+        null
+      ],
+      "referenceCharacters": 174,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Delivery Note",
+          "actual": "Delivery Note",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "DL-701",
+          "actual": "DL-701",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-24",
+          "actual": "2026-07-24",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Sample Depot",
+          "actual": "Sample Depot",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Demo Outlet",
+          "actual": "Demo Outlet",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "GBP",
+          "actual": "GBP",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 90,
+          "actual": 90,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Archive boxes",
+          "quantity": 6,
+          "unitPrice": 15,
+          "lineTotal": 90
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Archive boxes",
+          "quantity": 6,
+          "unitPrice": 15,
+          "lineTotal": 90
+        }
+      ],
+      "referenceText": "DELIVERY NOTE\nDelivery Note No.: DL-701\nDelivery date: 24 Jul 2026\nSupplier: Sample Depot\nConsignee: Demo Outlet\nCurrency: GBP\nArchive boxes  6  15.00  90.00\nGrand total: £90.00",
+      "transcript": "DELIVERY NOTE\n\nDelivery Note No.: DL-701\n\nDelivery date: 24 Jul 2026\n\nSupplier: Sample Depot\n\nConsignee: Demo Outlet\n\nCurrency: GBP\n\nArchive boxes 6 15.00 90.00\n\nGrand total: £90.00"
+    },
+    {
+      "id": "08-credit-invoice",
+      "file": "docs/samples/audit/08-credit-invoice.pdf",
+      "medium": "text PDF",
+      "language": "eng",
+      "method": "PDF text",
+      "confidence": [
+        null
+      ],
+      "referenceCharacters": 202,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Invoice",
+          "actual": "Invoice",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "CR-801",
+          "actual": "CR-801",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-25",
+          "actual": "2026-07-25",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Returns Sample",
+          "actual": "Returns Sample",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Demo Outlet",
+          "actual": "Demo Outlet",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "CAD",
+          "actual": "CAD",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": -1234,
+          "actual": -1234,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": 0,
+          "actual": 0,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": -1234,
+          "actual": -1234,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Book credit",
+          "quantity": 1,
+          "unitPrice": -1234,
+          "lineTotal": -1234
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Book credit",
+          "quantity": 1,
+          "unitPrice": -1234,
+          "lineTotal": -1234
+        }
+      ],
+      "referenceText": "INVOICE\nInvoice ID: CR-801\nInvoice date: 2026/07/25\nSeller: Returns Sample\nBuyer: Demo Outlet\nCurrency: CAD\nBook credit | 1 | -1,234.00 | -1,234.00\nNet amount: (1,234.00)\nVAT: 0.00\nTotal: CAD (1,234.00)",
+      "transcript": "INVOICE\n\nInvoice ID: CR-801\n\nInvoice date: 2026/07/25\n\nSeller: Returns Sample\n\nBuyer: Demo Outlet\n\nCurrency: CAD\n\nBook credit | 1 | -1,234.00 | -1,234.00\n\nNet amount: (1,234.00)\n\nVAT: 0.00\n\nTotal: CAD (1,234.00)"
+    },
+    {
+      "id": "09-uk-invoice-photo",
+      "file": "docs/samples/audit/09-uk-invoice-photo.jpg",
+      "medium": "simulated photo",
+      "language": "ukr",
+      "method": "Tesseract OCR",
+      "confidence": [
+        90
+      ],
+      "referenceCharacters": 191,
+      "edits": 6,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Invoice",
+          "actual": "Invoice",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "UA-904",
+          "actual": null,
+          "match": false
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-25",
+          "actual": "2026-07-25",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Макет Сервіс",
+          "actual": "Макет Сервіс",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Студія Приклад",
+          "actual": "Студія Приклад",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "UAH",
+          "actual": "UAH",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": 1250,
+          "actual": 1250,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": 250,
+          "actual": 250,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 1500,
+          "actual": 1500,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Монтаж",
+          "quantity": 1.25,
+          "unitPrice": 1000,
+          "lineTotal": 1250
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Монтаж",
+          "quantity": 1.25,
+          "unitPrice": 1000,
+          "lineTotal": 1250
+        }
+      ],
+      "referenceText": "РАХУНОК\nРахунок № UA-904\nДата: 25 липня 2026\nПостачальник: Макет Сервіс\nЗамовник: Студія Приклад\nМонтаж | 1,25 | 1 000,00 | 1 250,00\nБез ПДВ: 1 250,00\nПДВ: 250,00\nСума до сплати: 1 500,00 грн",
+      "transcript": "РАХУНОК\n\nРахунок Мо ША-904\n\nДата: 25 липня 2026\nПостачальник: Макет Сервіс\nЗамовник: Студія Приклад\nМонтаж | 1,25 | 1 000,00 Ї 1250,00\nБез ПДВ: 1 250,00\nПДВ: 250,00\nСума до сплати: 1 500,00 грн\n"
+    },
+    {
+      "id": "10-euro-receipt-png",
+      "file": "docs/samples/audit/10-euro-receipt-png.png",
+      "medium": "PNG scan",
+      "language": "eng",
+      "method": "Tesseract OCR",
+      "confidence": [
+        93
+      ],
+      "referenceCharacters": 102,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Receipt",
+          "actual": "Receipt",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "RC-1020",
+          "actual": "RC-1020",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-26",
+          "actual": "2026-07-26",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Demo Bakery",
+          "actual": "Demo Bakery",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": "EUR",
+          "actual": "EUR",
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 7.2,
+          "actual": 7.2,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Bread",
+          "quantity": 3,
+          "unitPrice": 2.4,
+          "lineTotal": 7.2
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Bread",
+          "quantity": 3,
+          "unitPrice": 2.4,
+          "lineTotal": 7.2
+        }
+      ],
+      "referenceText": "RECEIPT\nReceipt # RC-1020\nDate: 26-07-2026\nMerchant: Demo Bakery\nBread | 3 | 2,40 | 7,20\nTotal: € 7,20",
+      "transcript": "RECEIPT\n\nReceipt # RC-1020\n\nDate: 26-07-2026\nMerchant: Demo Bakery\nBread | 3 | 2,40 | 7,20\nTotal: € 7,20\n"
+    },
+    {
+      "id": "11-packing-note",
+      "file": "docs/samples/audit/11-packing-note.pdf",
+      "medium": "text PDF",
+      "language": "eng",
+      "method": "PDF text",
+      "confidence": [
+        null
+      ],
+      "referenceCharacters": 130,
+      "edits": 0,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Delivery Note",
+          "actual": "Delivery Note",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "PK-110",
+          "actual": "PK-110",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-07-29",
+          "actual": "2026-07-29",
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Synthetic Stockroom",
+          "actual": "Synthetic Stockroom",
+          "match": true
+        },
+        {
+          "field": "customer",
+          "expected": "Sample Outlet",
+          "actual": "Sample Outlet",
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": null,
+          "actual": null,
+          "match": true
+        }
+      ],
+      "itemsMatch": true,
+      "expectedItems": [
+        {
+          "description": "Cartons",
+          "quantity": 5,
+          "unitPrice": null,
+          "lineTotal": null
+        }
+      ],
+      "actualItems": [
+        {
+          "description": "Cartons",
+          "quantity": 5,
+          "unitPrice": null,
+          "lineTotal": null
+        }
+      ],
+      "referenceText": "DELIVERY NOTE\nDocument number: PK-110\nDate: 29 July 2026\nSupplier: Synthetic Stockroom\nCustomer: Sample Outlet\nCartons | 5 | - | -",
+      "transcript": "DELIVERY NOTE\n\nDocument number: PK-110\n\nDate: 29 July 2026\n\nSupplier: Synthetic Stockroom\n\nCustomer: Sample Outlet\n\nCartons | 5 | - | -"
+    },
+    {
+      "id": "12-ambiguous-receipt-photo",
+      "file": "docs/samples/audit/12-ambiguous-receipt-photo.jpg",
+      "medium": "simulated photo",
+      "language": "eng",
+      "method": "Tesseract OCR",
+      "confidence": [
+        91
+      ],
+      "referenceCharacters": 111,
+      "edits": 5,
+      "comparisons": [
+        {
+          "field": "type",
+          "expected": "Receipt",
+          "actual": "Receipt",
+          "match": true
+        },
+        {
+          "field": "number",
+          "expected": "SH-129",
+          "actual": "SH-129",
+          "match": true
+        },
+        {
+          "field": "date",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "supplier",
+          "expected": "Sample Street Shop",
+          "actual": "Sample street Shop",
+          "match": false
+        },
+        {
+          "field": "customer",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "currency",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "subtotal",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "tax",
+          "expected": null,
+          "actual": null,
+          "match": true
+        },
+        {
+          "field": "total",
+          "expected": 12,
+          "actual": 12,
+          "match": true
+        }
+      ],
+      "itemsMatch": false,
+      "expectedItems": [
+        {
+          "description": "Umbrella",
+          "quantity": 1,
+          "unitPrice": 12,
+          "lineTotal": 12
+        }
+      ],
+      "actualItems": [],
+      "referenceText": "RECEIPT\nReceipt # SH-129\nDate: 07/08/2026\nSeller: Sample Street Shop\nUmbrella | 1 | 12.00 | 12.00\nTotal: $12.00",
+      "transcript": "RECEIPT\n\nReceipt # SH-129\n\nDate: 07/08/2026\n\nseller: Sample street Shop\numbrella | 11 12.00 | 12.00\nTotal: $12.00\n"
+    }
+  ]
+}

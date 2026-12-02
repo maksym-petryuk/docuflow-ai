@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 516  >>
+stream
+BT /F1 18 Tf 60 720 Td (INVOICE) Tj ET
+BT /F1 18 Tf 60 677 Td (Invoice ID: CR-801) Tj ET
+BT /F1 18 Tf 60 634 Td (Invoice date: 2026/07/25) Tj ET
+BT /F1 18 Tf 60 591 Td (Seller: Returns Sample) Tj ET
+BT /F1 18 Tf 60 548 Td (Buyer: Demo Outlet) Tj ET
+BT /F1 18 Tf 60 505 Td (Currency: CAD) Tj ET
+BT /F1 18 Tf 60 462 Td (Book credit | 1 | -1,234.00 | -1,234.00) Tj ET
+BT /F1 18 Tf 60 419 Td (Net amount: \(1,234.00\)) Tj ET
+BT /F1 18 Tf 60 376 Td (VAT: 0.00) Tj ET
+BT /F1 18 Tf 60 333 Td (Total: CAD \(1,234.00\)) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000780 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+906
+%%EOF
